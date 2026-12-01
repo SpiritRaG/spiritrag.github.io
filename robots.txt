@@ -1,0 +1,5 @@
+# Everything may be crawled, app-ads.txt included (AdMob's crawler reads it).
+User-agent: *
+Allow: /
+
+Sitemap: https://spiritrag.github.io/sitemap.xml
