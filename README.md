@@ -12,6 +12,7 @@ a minute or two). Plain HTML and one stylesheet; no build step (`.nojekyll` turn
 | `espresso-shots/media/`       | That page's pictures and video, made from the game repo's store assets (below).        |
 | `espresso-shots/privacy.html` | Espresso Shots' privacy policy: the App Store's Privacy Policy URL, AdMob's GDPR form. |
 | `espresso-shots/support.html` | Espresso Shots' support page: the App Store's Support URL.                             |
+| `home-page/index.html`        | Home and privacy text for a private app; Google's sign-in setup links to it. Not listed. |
 | `app-ads.txt`                 | AdMob's ownership file. One line for the whole AdMob account, so it covers every game. |
 | `robots.txt`, `sitemap.xml`   | Everything may be crawled; the sitemap lists every page. Add a new page to it.         |
 | `style.css`, `404.html`       | The shared look, and the page for a wrong address.                                     |
@@ -22,7 +23,7 @@ a minute or two). Plain HTML and one stylesheet; no build step (`.nojekyll` turn
   link to these URLs. Add new pages instead.
 - **`app-ads.txt` stays at the root**, and the App Store listing's website must be this site, or AdMob can't find it.
   `robots.txt` must never block it.
-- **Search engines may list every page** (since the launch, 2026-12-01). Only `404.html` keeps
+- **Search engines may list every page** (since the launch, 2026-12-01). Only `404.html` and `home-page/` keep
   `<meta name="robots" content="noindex">`. A game that isn't out yet gets `noindex` on its pages until its launch.
 - **The App Store badge** is Apple's own, loaded from Apple as its Marketing Tools embed code does
   (toolbox.marketingtools.apple.com → the app → Badges and Lockups); don't redraw or recolour it. Its link carries the
